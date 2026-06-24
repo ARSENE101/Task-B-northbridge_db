@@ -1,0 +1,25 @@
+RequestID,StudentID,RoomID,Description,DateRaised,Status,AssignedStaff
+1,2007,13,WiFi issue,09/07/2025,Resolved,SJL
+2,2017,19,WiFi issue,10/07/2025,Resolved,SJL
+3,2000,6,Leaky tap,18/07/2025,Resolved,BMC
+4,2021,3,Light not working,12/07/2025,Pending,BMC
+5,2000,6,Broken heater,30/06/2025,Resolved,BMC
+6,2017,19,Leaky tap,22/07/2025,Resolved,SJL
+7,2011,44,Light not working,03/07/2025,Pending,SJL
+8,2011,44,Leaky tap,21/07/2025,Resolved,SJL
+9,2012,25,Leaky tap,09/07/2025,Resolved,SJL
+10,2000,6,Broken heater,09/07/2025,Pending,BMC
+11,2000,6,Leaky tap,18/07/2025,Pending,BMC
+12,2000,6,Light not working,07/07/2025,Pending,BMC
+13,2000,6,WiFi issue,24/06/2025,Resolved,BMC
+14,2004,23,WiFi issue,21/07/2025,Pending,BMC
+15,2017,19,Broken heater,05/07/2025,Pending,BMC
+16,2024,7,Broken heater,11/07/2025,Pending,SJL
+17,2024,7,Leaky tap,26/06/2025,Resolved,SJL
+18,2017,19,Light not working,04/07/2025,Resolved,BMC
+19,2020,22,Leaky tap,19/07/2025,Pending,BMC
+20,2022,53,Light not working,14/07/2025,Pending,SJL
+21,2024,7,WiFi issue,16/07/2025,Pending,BMC
+22,2017,19,Broken heater,30/06/2025,Pending,SJL
+23,2041,24,Leaky tap,05/07/2025,Pending,BMC
+24,2023,8,Leaky tap,26/06/2025,Resolved,SJL
